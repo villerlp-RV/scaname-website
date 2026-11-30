@@ -92,3 +92,33 @@
       });
   });
 })();
+
+// Where the visitor came from (utm_source etc. on the landing URL, e.g. a
+// TikTok ad at ?utm_source=tiktok) is passed on to Google Play, so Play
+// Console's acquisition report shows installs by that source instead of
+// "website". Remembered for the visit, so it survives moving between pages.
+// The button's own campaign (hero, pricing, ...) moves to utm_content.
+(function () {
+  var KEY = "scaname.utm";
+  var clean = function (v) { return String(v || "").toLowerCase().replace(/[^a-z0-9_.-]/g, "").slice(0, 40); };
+  var q = new URLSearchParams(location.search);
+  var from = { source: clean(q.get("utm_source")), medium: clean(q.get("utm_medium")), campaign: clean(q.get("utm_campaign")) };
+  try {
+    if (from.source) sessionStorage.setItem(KEY, JSON.stringify(from));
+    else from = JSON.parse(sessionStorage.getItem(KEY) || "null") || from;
+  } catch (e) {}
+  if (!from.source) return;
+  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
+    try {
+      var url = new URL(a.href);
+      var ref = new URLSearchParams(url.searchParams.get("referrer") || "");
+      var placement = ref.get("utm_campaign") || "";
+      ref.set("utm_source", from.source);
+      ref.set("utm_medium", from.medium || "web");
+      ref.set("utm_campaign", from.campaign || "website");
+      if (placement) ref.set("utm_content", placement);
+      url.searchParams.set("referrer", ref.toString());
+      a.href = url.toString();
+    } catch (e) {}
+  });
+})();
