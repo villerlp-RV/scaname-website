@@ -293,3 +293,42 @@ section.alt { background: var(--paper-2); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 560px) { .join-row { flex-direction: column; } }
 @media (prefers-color-scheme: dark) { .join-msg.ok { color: #5fd49a; } .join-msg.err { color: #ff8a80; } }
+
+/* App color swatches (showcase) */
+.swatches { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.swatches span { width: 28px; height: 28px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px var(--card), 0 0 0 3px var(--line); }
+.swatch-note { margin-top: 10px; color: var(--ink-soft); font-size: 15px; }
+.swatch-note strong { color: var(--ink); }
+
+/* Holiday Greetings (warm dark band, same look in both themes) */
+.holiday { background: radial-gradient(60% 70% at 25% 55%, rgba(200,119,58,.3), transparent 70%), radial-gradient(120% 100% at 80% 0%, #3a2416, #140c08 70%); color: #f3ece3; overflow: hidden; }
+.holiday .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.holiday .eyebrow { color: #f0a868; }
+.holiday h2 { color: #fbf5ec; margin: 6px 0 14px; }
+.holiday p, .holiday li { color: #d8cabb; }
+.holiday strong { color: #fbf5ec; }
+.holiday ul { padding-left: 18px; }
+.holiday li { margin: 8px 0; }
+.holiday-cards { position: relative; height: 420px; }
+.holiday-cards img { position: absolute; width: 230px; height: auto; filter: drop-shadow(0 24px 36px rgba(0,0,0,.55)); }
+.holiday-cards img:nth-child(1) { left: 52%; top: 10px; transform: rotate(9deg); }
+.holiday-cards img:nth-child(2) { left: 33%; top: 30px; transform: rotate(-1deg); }
+.holiday-cards img:nth-child(3) { left: 12%; top: 60px; transform: rotate(-9deg); }
+@media (max-width: 860px) {
+  .holiday .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .holiday-cards { height: 330px; order: 2; }
+  .holiday-cards img { width: 170px; }
+  .holiday-cards img:nth-child(1) { left: auto; right: 4%; }
+  .holiday-cards img:nth-child(2) { left: 50%; transform: translateX(-50%) rotate(-1deg); }
+  .holiday-cards img:nth-child(3) { left: 4%; }
+}
+
+/* Pricing add-on row */
+.addon { display: flex; align-items: center; gap: 18px; margin-top: 16px; background: var(--card); border: 1px dashed var(--rust); border-radius: var(--radius); padding: 18px 22px; box-shadow: var(--shadow); }
+.addon-ico { font-size: 30px; line-height: 1; }
+.addon h3 { font-size: 20px; }
+.addon p { color: var(--ink-soft); font-size: 15px; margin-top: 2px; }
+.addon > div:nth-child(2) { flex: 1; }
+.addon .price { font-family: var(--display); font-size: 32px; white-space: nowrap; }
+.addon .price small { font-family: var(--body); font-size: 15px; color: var(--muted); font-weight: 500; }
+@media (max-width: 560px) { .addon { flex-wrap: wrap; } .addon .price { width: 100%; padding-left: 48px; } }
