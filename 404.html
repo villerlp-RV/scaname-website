@@ -12,6 +12,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;500;600;700&display=swap"></noscript>
+<script>
+  // scaname.com/greet/<id> (a holiday card link typed or shortened without
+  // "?id="): forward to the card page.
+  (function () {
+    var m = location.pathname.match(/^\/greet\/([A-Za-z0-9]{8,64})\/?$/);
+    if (m) location.replace("https://scaname.base44.app/greet/" + m[1]);
+  })();
+</script>
 <link rel="stylesheet" href="/assets/site.css?v=73392d4c">
 </head>
 <body>

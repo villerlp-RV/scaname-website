@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your holiday card · Scaname</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8b4513">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<script>
+  // Holiday greetings sent from the Scaname app link here
+  // (scaname.com/greet/?id=…); the card itself lives in the app at
+  // scaname.base44.app/greet/<id>. Only plain ids are forwarded, so this
+  // page can't be used to redirect anywhere else.
+  (function () {
+    var id = new URLSearchParams(location.search).get("id") || "";
+    if (/^[A-Za-z0-9]{8,64}$/.test(id)) {
+      location.replace("https://scaname.base44.app/greet/" + id);
+    }
+  })();
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#140c08;color:#f3ece3;font:500 18px/1.5 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:64px;height:64px;border-radius:15px;box-shadow:0 0 30px rgba(233,160,102,.45)}
+  a{color:#f0a868}
+</style>
+</head>
+<body>
+  <main>
+    <img src="/assets/icon.svg" alt="Scaname">
+    <p id="opening">Opening your holiday card…</p>
+    <p id="bad" hidden>This card link isn't complete. <a href="/">Visit scaname.com</a></p>
+  </main>
+  <script>
+    if (!/^[A-Za-z0-9]{8,64}$/.test(new URLSearchParams(location.search).get("id") || "")) { document.getElementById("bad").hidden = false; document.getElementById("opening").hidden = true; }
+  </script>
+</body>
+</html>
