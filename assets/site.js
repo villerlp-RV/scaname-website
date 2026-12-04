@@ -122,3 +122,14 @@
     } catch (e) {}
   });
 })();
+
+// Try it: size the card playground's iframe to its content.
+(function () {
+  var f = document.getElementById("try-card");
+  if (!f) return;
+  window.addEventListener("message", function (e) {
+    if (e.source !== f.contentWindow || !e.data || e.data.type !== "scaname-try-height") return;
+    var h = Math.max(400, Math.min(4000, Number(e.data.height) || 0));
+    f.style.height = h + "px";
+  });
+})();
