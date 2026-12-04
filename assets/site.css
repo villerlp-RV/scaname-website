@@ -332,3 +332,11 @@ section.alt { background: var(--paper-2); }
 .addon .price { font-family: var(--display); font-size: 32px; white-space: nowrap; }
 .addon .price small { font-family: var(--body); font-size: 15px; color: var(--muted); font-weight: 500; }
 @media (max-width: 560px) { .addon { flex-wrap: wrap; } .addon .price { width: 100%; padding-left: 48px; } }
+
+/* Try it: interactive card (iframe of /try/, built from the app) */
+.try-head { text-align: center; max-width: 640px; margin: 0 auto 28px; }
+.try-head p:last-child { color: var(--ink-soft); }
+.try-frame { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #f3ece1; }
+.try-frame iframe { display: block; width: 100%; border: 0; }
+.try-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; margin-top: 26px; text-align: center; }
+.try-foot p { color: var(--ink-soft); max-width: 52ch; margin: 0; font-size: 15px; }
