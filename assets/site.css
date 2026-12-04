@@ -340,3 +340,23 @@ section.alt { background: var(--paper-2); }
 .try-frame iframe { display: block; width: 100%; border: 0; }
 .try-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; margin-top: 26px; text-align: center; }
 .try-foot p { color: var(--ink-soft); max-width: 52ch; margin: 0; font-size: 15px; }
+
+/* "Try before you buy" notification: points to the #try card designer */
+.try-toast {
+  position: fixed; right: 20px; bottom: 20px; z-index: 40; width: min(360px, calc(100vw - 32px));
+  display: flex; gap: 12px; align-items: flex-start; padding: 14px 12px 14px 14px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px -18px rgba(28,25,22,.45);
+  animation: try-toast-in .35s ease-out;
+}
+.try-toast[hidden] { display: none; }
+.try-toast img { border-radius: 10px; flex-shrink: 0; }
+.try-toast div { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.try-toast strong { font-family: var(--display); font-size: 18px; color: var(--ink); line-height: 1.2; }
+.try-toast span { font-size: 14px; color: var(--ink-soft); line-height: 1.4; }
+.try-toast-btn { align-self: flex-start; margin-top: 8px; background: var(--rust); color: #fff; font-weight: 600; font-size: 14px; padding: 7px 16px; border-radius: 999px; text-decoration: none; }
+.try-toast-btn:hover { filter: brightness(1.1); }
+.try-toast-close { background: none; border: 0; color: var(--ink-soft); font-size: 22px; line-height: 1; padding: 0 4px; cursor: pointer; }
+.get-bar:not([hidden]) ~ .try-toast { bottom: 92px; }
+@media (max-width: 600px) { .try-toast { left: 16px; right: 16px; bottom: 16px; width: auto; } }
+@keyframes try-toast-in { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .try-toast { animation: none; } }
