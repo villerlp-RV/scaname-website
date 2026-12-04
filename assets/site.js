@@ -3,7 +3,6 @@
 // - Android phones: a "Get Scaname" bar once the top badge scrolls away,
 //   hidden again at the closing call to action; it can be closed.
 // - Reduced motion: the demo video doesn't autoplay.
-// - Home page: Google Play taps are reported to the TikTok Pixel.
 (function () {
   var ua = navigator.userAgent || "";
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -18,25 +17,6 @@
     video.removeAttribute("autoplay");
     video.pause();
     video.controls = true;
-  }
-
-  // TikTok Pixel (home page only): count taps on any Google Play link as a
-  // ClickButton event. Does nothing on pages without the pixel.
-  if (window.ttq) {
-    document.querySelectorAll('a[href*="play.google.com/store/apps"]').forEach(function (a) {
-      a.addEventListener("click", function (ev) {
-        var href = a.getAttribute("href") || "";
-        try {
-          var m = /utm_campaign%3D([a-z_]+)/.exec(href);
-          window.ttq.track("ClickButton", { content_name: "Get it on Google Play", content_id: m ? m[1] : "play" });
-        } catch (e) {}
-        // Google Play opens at once on Android, which can cut the event off.
-        // For a plain tap, wait a moment so it can be sent, then go.
-        if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || a.target === "_blank") return;
-        ev.preventDefault();
-        setTimeout(function () { window.location.href = href; }, 300);
-      });
-    });
   }
 
   var bar = document.querySelector(".get-bar");
@@ -84,7 +64,6 @@
         say("You're on the list! Your 10 bonus scans are waiting: sign up in the app with this email and they're added automatically.", true);
         form.querySelector(".join-row").hidden = true;
         form.querySelector(".join-consent").hidden = true;
-        try { if (window.ttq) window.ttq.track("SubmitForm", { content_name: "Email list" }); } catch (e) {}
       })
       .catch(function (e) {
         btn.disabled = false;
@@ -94,7 +73,7 @@
 })();
 
 // Where the visitor came from (utm_source etc. on the landing URL, e.g. a
-// TikTok ad at ?utm_source=tiktok) is passed on to Google Play, so Play
+// social post at ?utm_source=tiktok) is passed on to Google Play, so Play
 // Console's acquisition report shows installs by that source instead of
 // "website". Remembered for the visit, so it survives moving between pages.
 // The button's own campaign (hero, pricing, ...) moves to utm_content.
@@ -132,4 +111,33 @@
     var h = Math.max(400, Math.min(4000, Number(e.data.height) || 0));
     f.style.height = h + "px";
   });
+})();
+
+// "Try before you buy" notification: once the visitor scrolls past the
+// hero, invite them to the card designer (#try). Hidden while #try is on
+// screen, after they've seen it, or once closed (for this visit).
+(function () {
+  var toast = document.querySelector(".try-toast");
+  var hero = document.querySelector(".hero");
+  var tryEl = document.getElementById("try");
+  if (!toast || !hero || !tryEl || !("IntersectionObserver" in window)) return;
+  var KEY = "scaname-try-toast";
+  var done = false;
+  try { done = sessionStorage.getItem(KEY) === "1"; } catch (e) {}
+  if (done) return;
+  var heroVisible = true, tryVisible = false;
+  var finish = function () {
+    done = true;
+    try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
+    toast.hidden = true;
+  };
+  var update = function () {
+    if (done) return;
+    if (tryVisible) return finish(); // they found it
+    toast.hidden = heroVisible;
+  };
+  new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(hero);
+  new IntersectionObserver(function (e) { tryVisible = e[0].isIntersecting; update(); }, { threshold: 0.25 }).observe(tryEl);
+  toast.querySelector(".try-toast-close").addEventListener("click", finish);
+  toast.querySelector(".try-toast-btn").addEventListener("click", finish);
 })();
