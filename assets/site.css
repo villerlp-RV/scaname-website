@@ -360,3 +360,14 @@ section.alt { background: var(--paper-2); }
 @media (max-width: 600px) { .try-toast { left: 16px; right: 16px; bottom: 16px; width: auto; } }
 @keyframes try-toast-in { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { .try-toast { animation: none; } }
+
+/* Email list at the top of the home page */
+section.join-top { padding: 28px 0 8px; }
+.join-top .join-card { position: relative; max-width: 760px; padding: 34px 28px 26px; border: 2px solid var(--rust); background: linear-gradient(180deg, var(--rust-soft), transparent 70%), var(--card); }
+.join-badge { width: 78px; height: 78px; margin: -6px auto 10px; border-radius: 50%; background: var(--rust); color: #fff8ee; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; box-shadow: 0 10px 24px -10px rgba(139,69,19,.6); transform: rotate(-8deg); }
+.join-badge b { font-size: 28px; font-weight: 800; }
+.join-badge span { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-top: 3px; }
+.join-perks { list-style: none; padding: 0; margin: 16px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; font-size: 14px; color: var(--ink-soft); }
+.join-perks li { background: var(--rust-soft); border-radius: 999px; padding: 6px 12px; }
+.join-perks b { color: var(--ink); }
+@media (max-width: 560px) { .join-top .join-card { padding: 28px 18px 22px; } .join-perks { flex-direction: column; align-items: center; } }
