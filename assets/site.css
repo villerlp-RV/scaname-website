@@ -406,3 +406,6 @@ section.join-top { padding: 28px 0 8px; }
 .site-nav a.signin:hover { border-color: var(--rust); color: var(--rust); }
 @media (max-width: 720px) { .site-nav { gap: 12px; } .site-nav a.signin { padding: 6px 12px; font-size: 14px; } }
 @media (max-width: 400px) { .site-nav .play-small img { height: 32px; } }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.site-nav a { white-space: nowrap; }
+@media (max-width: 1040px) { .site-nav { gap: 16px; } .site-nav a[href="/#try"], .site-nav a[href="/#holiday"] { display: none; } }
