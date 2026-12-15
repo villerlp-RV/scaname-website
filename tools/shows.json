@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-15",
+  "fields": {
+    "tech": "Tech & media",
+    "retail": "Retail & consumer",
+    "build": "Construction & trades",
+    "health": "Healthcare",
+    "auto": "Auto dealers",
+    "food": "Food & agriculture",
+    "realestate": "Real estate",
+    "music": "Music & education"
+  },
+  "shows": [
+    {"slug":"midwest-clinic-2026","name":"The Midwest Clinic","url":"https://www.midwestclinic.org/","start":"2026-12-16","end":"2026-12-18","city":"Chicago, IL","venue":"McCormick Place West","field":"music","tip":"Band and orchestra directors meet hundreds of vendors. Scan every card before the flight home."},
+    {"slug":"ces-2027","name":"CES 2027","url":"https://www.ces.tech/","start":"2027-01-06","end":"2027-01-09","city":"Las Vegas, NV","venue":"","field":"tech","tip":"Four days, several venues, a lot of badges. Badge mode reads each one into a contact."},
+    {"slug":"nrf-2027","name":"NRF 2027: Retail's Big Show","url":"https://nrfbigshow.nrf.com/","start":"2027-01-10","end":"2027-01-12","city":"New York, NY","venue":"","field":"retail","tip":"Retail buyers and vendors trade cards all day. Tag every contact with the show and export your leads."},
+    {"slug":"world-of-concrete-2027","name":"World of Concrete 2027","url":"https://www.worldofconcrete.com/","start":"2027-01-19","end":"2027-01-21","city":"Las Vegas, NV","venue":"Las Vegas Convention Center","field":"build","tip":"Contractor and supplier cards, scanned at the booth and saved with a note."},
+    {"slug":"ahr-expo-2027","name":"AHR Expo 2027","url":"https://www.ahrexpo.com/","start":"2027-01-25","end":"2027-01-27","city":"Chicago, IL","venue":"McCormick Place","field":"build","tip":"HVACR distributors and manufacturers. Scan the badge, add a follow-up date, move on."},
+    {"slug":"ippe-2027","name":"IPPE 2027","url":"https://www.ippexpo.org/","start":"2027-01-26","end":"2027-01-28","city":"Atlanta, GA","venue":"Georgia World Congress Center","field":"food","tip":"Poultry, meat and feed suppliers. Keep every supplier card with a note on what you discussed."},
+    {"slug":"namm-2027","name":"The 2027 NAMM Show","url":"https://www.namm.org/thenammshow","start":"2027-01-28","end":"2027-01-30","city":"Anaheim, CA","venue":"Anaheim Convention Center","field":"music","tip":"Exhibit days Jan 28–30. Dealers and brands: scan each card as you leave the booth."},
+    {"slug":"ibs-2027","name":"International Builders' Show (IBS) 2027","url":"https://www.buildersshow.com/","start":"2027-02-02","end":"2027-02-04","city":"Las Vegas, NV","venue":"Las Vegas Convention Center","field":"build","tip":"Builders, remodelers and suppliers. Export the week's leads to CSV for your CRM."},
+    {"slug":"nada-2027","name":"NADA Show 2027","url":"https://www.nada.org/exhibit","start":"2027-02-17","end":"2027-02-20","city":"Orlando, FL","venue":"Orange County Convention Center, West Concourse","field":"auto","tip":"Expo floor Feb 18–20. Dealer and vendor badges, straight into your contacts."},
+    {"slug":"toy-fair-2027","name":"Toy Fair New York 2027","url":"https://toyassociation.org/tf","start":"2027-02-20","end":"2027-02-23","city":"New York, NY","venue":"Jacob K. Javits Center","field":"retail","tip":"Buyer meetings back to back. Add a voice note after each one so you remember who wanted what."},
+    {"slug":"aaos-2027","name":"AAOS 2027 Annual Meeting","url":"https://www.aaos.org/annual","start":"2027-03-03","end":"2027-03-06","city":"Las Vegas, NV","venue":"","field":"health","tip":"Orthopedic reps: scan the business cards and badges you collect. Business contacts only."},
+    {"slug":"hse-2027","name":"Hardlines Supplier Event (formerly the National Hardware Show)","url":"https://www.hardlinessupplierevent.com/","start":"2027-03-09","end":"2027-03-10","city":"Las Vegas, NV","venue":"Las Vegas Convention Center","field":"retail","tip":"Hardware and home-improvement buyers and suppliers. Two days, every card kept."},
+    {"slug":"aad-2027","name":"AAD 2027 Annual Meeting","url":"https://www.aad.org/member/meetings-education/am27","start":"2027-03-19","end":"2027-03-23","city":"San Francisco, CA","venue":"","field":"health","tip":"Dermatology industry reps: keep every exhibitor and colleague card with a follow-up."},
+    {"slug":"nab-2027","name":"NAB Show 2027","url":"https://nabshow.com/","start":"2027-04-04","end":"2027-04-07","city":"Las Vegas, NV","venue":"Las Vegas Convention Center","field":"tech","tip":"Exhibit days Apr 4–7. Broadcast and media tech badges, scanned and tagged with the show."},
+    {"slug":"himss-2027","name":"HIMSS27 Global Health Conference & Exhibition","url":"https://www.himssconference.com/","start":"2027-04-05","end":"2027-04-08","city":"Chicago, IL","venue":"McCormick Place","field":"health","tip":"Health IT vendors and buyers. Exhibition Apr 6–8; group your leads by booth day."},
+    {"slug":"acc-2027","name":"ACC.27 Annual Scientific Session","url":"https://accscientificsession.acc.org/","start":"2027-04-10","end":"2027-04-12","city":"Houston, TX","venue":"","field":"health","tip":"Cardiology reps: scan the badges, add a note, follow up the week after."},
+    {"slug":"nar-legislative-2027","name":"REALTORS® Legislative Meetings","url":"https://www.nar.realtor/events","start":"2027-05-22","end":"2027-05-27","city":"Washington, DC","venue":"","field":"realestate","tip":"Agents and brokers from every state. Keep each referral contact with a note on their market."},
+    {"slug":"asco-2027","name":"2027 ASCO Annual Meeting","url":"https://www.asco.org/annual-meeting","start":"2027-06-04","end":"2027-06-08","city":"Chicago, IL","venue":"McCormick Place","field":"health","tip":"Oncology's biggest week. Business contacts only: cards and badges, never patient information."}
+  ]
+}

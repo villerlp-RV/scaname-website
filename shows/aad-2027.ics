@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aad-2027-2027-03-19@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270324
+SUMMARY:AAD 2027 Annual Meeting
+LOCATION:San Francisco\, CA
+URL:https://www.aad.org/member/meetings-education/am27
+DESCRIPTION:Official site: https://www.aad.org/member/meetings-education/am
+ 27 . Dates from the official site as of 2026-12-15\; check before you trav
+ el. Scan every card and badge with Scaname: https://scaname.com/?utm_sourc
+ e=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

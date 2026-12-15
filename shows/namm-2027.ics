@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:namm-2027-2027-01-28@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:The 2027 NAMM Show
+LOCATION:Anaheim\, CA\, Anaheim Convention Center
+URL:https://www.namm.org/thenammshow
+DESCRIPTION:Official site: https://www.namm.org/thenammshow . Dates from th
+ e official site as of 2026-12-15\; check before you travel. Scan every car
+ d and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

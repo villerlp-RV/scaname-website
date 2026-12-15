@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ces-2027-2027-01-06@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas\, NV
+URL:https://www.ces.tech/
+DESCRIPTION:Official site: https://www.ces.tech/ . Dates from the official 
+ site as of 2026-12-15\; check before you travel. Scan every card and badge
+  with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

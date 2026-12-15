@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aaos-2027-2027-03-03@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAOS 2027 Annual Meeting
+LOCATION:Las Vegas\, NV
+URL:https://www.aaos.org/annual
+DESCRIPTION:Official site: https://www.aaos.org/annual . Dates from the off
+ icial site as of 2026-12-15\; check before you travel. Scan every card and
+  badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nab-2027-2027-04-04@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas\, NV\, Las Vegas Convention Center
+URL:https://nabshow.com/
+DESCRIPTION:Official site: https://nabshow.com/ . Dates from the official s
+ ite as of 2026-12-15\; check before you travel. Scan every card and badge 
+ with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

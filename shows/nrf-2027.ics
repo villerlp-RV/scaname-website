@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nrf-2027-2027-01-10@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:New York\, NY
+URL:https://nrfbigshow.nrf.com/
+DESCRIPTION:Official site: https://nrfbigshow.nrf.com/ . Dates from the off
+ icial site as of 2026-12-15\; check before you travel. Scan every card and
+  badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

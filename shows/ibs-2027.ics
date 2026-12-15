@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibs-2027-2027-02-02@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:International Builders' Show (IBS) 2027
+LOCATION:Las Vegas\, NV\, Las Vegas Convention Center
+URL:https://www.buildersshow.com/
+DESCRIPTION:Official site: https://www.buildersshow.com/ . Dates from the o
+ fficial site as of 2026-12-15\; check before you travel. Scan every card a
+ nd badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

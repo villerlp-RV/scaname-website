@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ahr-expo-2027-2027-01-25@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:AHR Expo 2027
+LOCATION:Chicago\, IL\, McCormick Place
+URL:https://www.ahrexpo.com/
+DESCRIPTION:Official site: https://www.ahrexpo.com/ . Dates from the offici
+ al site as of 2026-12-15\; check before you travel. Scan every card and ba
+ dge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
