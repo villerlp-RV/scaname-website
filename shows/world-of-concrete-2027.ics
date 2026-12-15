@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:world-of-concrete-2027-2027-01-19@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:World of Concrete 2027
+LOCATION:Las Vegas\, NV\, Las Vegas Convention Center
+URL:https://www.worldofconcrete.com/
+DESCRIPTION:Official site: https://www.worldofconcrete.com/ . Dates from th
+ e official site as of 2026-12-15\; check before you travel. Scan every car
+ d and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

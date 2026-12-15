@@ -18,3 +18,11 @@ no build step. Every change merged to `main` is live in about a minute.
 fetch the new file as soon as it changes (GitHub Pages lets browsers cache
 files for 10 minutes). After editing either one, update the version in every
 `.html` file, e.g. with the first 8 characters of `sha1sum assets/site.css`.
+
+## Trade show calendar (`/shows`)
+`shows.html` and the calendar files in `shows/` are built from
+`tools/shows.json` by `tools/build_shows.py` (page layout:
+`tools/shows.template.html`). To add or change a show, check its dates on the
+official site, edit `shows.json` (and its `checked` date), then run
+`python3 tools/build_shows.py` and commit everything it changed. Shows that have
+ended drop off automatically on the next build. No show logos; names and links only.

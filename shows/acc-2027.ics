@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acc-2027-2027-04-10@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270413
+SUMMARY:ACC.27 Annual Scientific Session
+LOCATION:Houston\, TX
+URL:https://accscientificsession.acc.org/
+DESCRIPTION:Official site: https://accscientificsession.acc.org/ . Dates fr
+ om the official site as of 2026-12-15\; check before you travel. Scan ever
+ y card and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

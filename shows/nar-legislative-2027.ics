@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nar-legislative-2027-2027-05-22@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270528
+SUMMARY:REALTORS® Legislative Meetings
+LOCATION:Washington\, DC
+URL:https://www.nar.realtor/events
+DESCRIPTION:Official site: https://www.nar.realtor/events . Dates from the 
+ official site as of 2026-12-15\; check before you travel. Scan every card 
+ and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

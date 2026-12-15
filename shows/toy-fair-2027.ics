@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:toy-fair-2027-2027-02-20@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+SUMMARY:Toy Fair New York 2027
+LOCATION:New York\, NY\, Jacob K. Javits Center
+URL:https://toyassociation.org/tf
+DESCRIPTION:Official site: https://toyassociation.org/tf . Dates from the o
+ fficial site as of 2026-12-15\; check before you travel. Scan every card a
+ nd badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

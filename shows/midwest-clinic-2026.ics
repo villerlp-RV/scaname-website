@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:midwest-clinic-2026-2026-12-16@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Midwest Clinic
+LOCATION:Chicago\, IL\, McCormick Place West
+URL:https://www.midwestclinic.org/
+DESCRIPTION:Official site: https://www.midwestclinic.org/ . Dates from the 
+ official site as of 2026-12-15\; check before you travel. Scan every card 
+ and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

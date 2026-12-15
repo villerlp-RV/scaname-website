@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:himss-2027-2027-04-05@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS27 Global Health Conference & Exhibition
+LOCATION:Chicago\, IL\, McCormick Place
+URL:https://www.himssconference.com/
+DESCRIPTION:Official site: https://www.himssconference.com/ . Dates from th
+ e official site as of 2026-12-15\; check before you travel. Scan every car
+ d and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

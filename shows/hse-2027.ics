@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hse-2027-2027-03-09@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Hardlines Supplier Event (formerly the National Hardware Show)
+LOCATION:Las Vegas\, NV\, Las Vegas Convention Center
+URL:https://www.hardlinessupplierevent.com/
+DESCRIPTION:Official site: https://www.hardlinessupplierevent.com/ . Dates 
+ from the official site as of 2026-12-15\; check before you travel. Scan ev
+ ery card and badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
