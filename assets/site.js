@@ -1,5 +1,5 @@
 // Small helpers for getting visitors to the app.
-// - iPhone/iPad: show the "Scaname is on Android for now" note.
+// - iPhone/iPad: only the App Store badge; Android: only Google Play (site.css).
 // - Android phones: a "Get Scaname" bar once the top badge scrolls away,
 //   hidden again at the closing call to action; it can be closed.
 // - Reduced motion: the demo video doesn't autoplay.
@@ -8,9 +8,7 @@
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   var android = /Android/i.test(ua);
 
-  if (ios) {
-    document.querySelectorAll(".ios-note").forEach(function (el) { el.hidden = false; });
-  }
+  document.documentElement.classList.add(ios ? "is-ios" : android ? "is-android" : "is-computer");
 
   var video = document.querySelector("video.demo");
   if (video && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
