@@ -66,13 +66,23 @@ p { margin: 0; }
 .site-nav a { color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 15px; }
 .site-nav a:hover { color: var(--ink); }
 .site-nav .play-small img { height: 38px; width: auto; }
+.site-nav .appstore-small img { height: 30px; width: auto; display: block; }
 @media (max-width: 720px) {
-  .site-nav a:not(.play-small) { display: none; }
+  .site-nav a:not(.play-small):not(.appstore-small) { display: none; }
 }
 
 /* Buttons and badges */
 .play-badge { display: inline-block; }
 .play-badge img { height: 58px; width: auto; }
+/* Apple's badge has no built-in margin, Google's does: 44px matches the
+   visible height of the 58px Play badge. */
+.appstore-badge { display: inline-block; vertical-align: middle; margin: 0 6px; }
+.appstore-badge img { height: 44px; width: auto; display: block; }
+.play-badge { vertical-align: middle; }
+/* One store per phone: iPhone/iPad visitors see only the App Store, Android
+   visitors only Google Play. Computers see both. */
+.is-ios .play-badge, .is-ios .play-small, .is-ios .qr-get { display: none !important; }
+.is-android .appstore-badge, .is-android .appstore-small { display: none !important; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none;
@@ -248,9 +258,6 @@ section.alt { background: var(--paper-2); }
 @media (min-width: 900px) and (hover: hover) and (pointer: fine) { .qr-get { display: flex; } }
 
 /* iPhone visitors. */
-.ios-note { margin-top: 14px; font-size: 15px; color: var(--ink-soft); }
-.ios-note[hidden] { display: none; }
-.cta-band .ios-note { margin-top: 16px; }
 
 .pricing-cta { text-align: center; margin: 28px 0 0; }
 
