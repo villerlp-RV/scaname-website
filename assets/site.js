@@ -1,5 +1,5 @@
 // Small helpers for getting visitors to the app.
-// - iPhone/iPad: only the App Store badge; Android: only Google Play (site.css).
+// - iPhone/iPad: only the App Store badge; Android and computers: both (site.css).
 // - Android phones: a "Get Scaname" bar once the top badge scrolls away,
 //   hidden again at the closing call to action; it can be closed.
 // - Reduced motion: the demo video doesn't autoplay.
