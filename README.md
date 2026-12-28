@@ -25,4 +25,7 @@ files for 10 minutes). After editing either one, update the version in every
 `tools/shows.template.html`). To add or change a show, check its dates on the
 official site, edit `shows.json` (and its `checked` date), then run
 `python3 tools/build_shows.py` and commit everything it changed. Shows that have
-ended drop off automatically on the next build. No show logos; names and links only.
+ended are hidden on the page right away and drop out of the files on the next build.
+The build also writes `shows/list.json`, which the app reads for Event mode: add
+keys if needed, but don't rename or remove any. Give a show a short `"event"`
+name if its name is over 60 characters. No show logos; names and links only.

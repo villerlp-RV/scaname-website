@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:inman-connect-ny-2027-2027-01-25@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:Inman Connect New York 2027
+LOCATION:New York\, NY\, New York Hilton Midtown
+URL:https://events.inman.com/inman-connect-new-york
+DESCRIPTION:Official site: https://events.inman.com/inman-connect-new-york 
+ . Dates from the official site as of 2026-12-15\; check before you travel.
+  Scan every card and badge with Scaname: https://scaname.com/?utm_source=c
+ alendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

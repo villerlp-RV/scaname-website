@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nar-nxt-2027-2027-11-12@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271115
+SUMMARY:NAR NXT 2027
+LOCATION:San Diego\, CA
+URL:https://narnxt.realtor/
+DESCRIPTION:Official site: https://narnxt.realtor/ . Dates from the officia
+ l site as of 2026-12-15\; check before you travel. Scan every card and bad
+ ge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

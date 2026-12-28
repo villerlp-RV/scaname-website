@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds shows.html and shows/<slug>.ics from tools/shows.json.
+"""Builds shows.html, shows/<slug>.ics and shows/list.json from tools/shows.json.
 
 Run from the repo root:  python3 tools/build_shows.py
 Edit shows.json (dates from each show's official site), then re-run and commit.
@@ -9,7 +9,7 @@ import json, html, datetime, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((ROOT / "tools/shows.json").read_text())
 checked = data["checked"]                      # e.g. "2026-12-15"
-today = datetime.date.fromisoformat(checked)
+today = datetime.date.today()
 FIELDS = data["fields"]                        # {key: label}
 shows = sorted((s for s in data["shows"] if datetime.date.fromisoformat(s["end"]) >= today), key=lambda s: s["start"])
 
@@ -49,6 +49,14 @@ out = ROOT / "shows"; out.mkdir(exist_ok=True)
 for f in out.glob("*.ics"): f.unlink()
 for s in shows: (out / f"{s['slug']}.ics").write_text(ics(s), newline="")
 
+# The list the app reads (Event mode, src/lib/shows.js in the app repo). Every
+# app version in use reads it, so add keys but don't rename or remove any.
+# "event" is a shorter name for the event's tag, which holds 60 characters.
+for s in shows:
+    assert len(s.get("event") or s["name"]) <= 60, f'{s["slug"]}: add a short "event" name (at most 60 characters)'
+KEYS = ("slug", "name", "event", "start", "end", "city", "field")
+(out / "list.json").write_text(json.dumps({"checked": checked, "fields": FIELDS, "shows": [{k: s[k] for k in KEYS if s.get(k)} for s in shows]}, ensure_ascii=False, indent=1) + "\n")
+
 chips = '<button type="button" class="chip on" data-field="all" aria-pressed="true">All fields</button>' + "".join(
     f'<button type="button" class="chip" data-field="{k}" aria-pressed="false">{e(v)}</button>' for k, v in FIELDS.items())
 body, month = [], None
@@ -60,7 +68,7 @@ for s in shows:
         body.append(f'<section class="month"><h2>{MONTH[a.month-1]} {a.year}</h2><div class="show-list">')
     tag = FIELDS[s["field"]]
     body.append(
-        f'<article class="show" data-field="{s["field"]}">'
+        f'<article class="show" data-field="{s["field"]}" data-end="{s["end"]}">'
         f'<div class="show-date"><span>{MON[a.month-1]}</span><b>{a.day}</b></div>'
         f'<div class="show-main"><h3><a href="{e(s["url"])}" rel="noopener" target="_blank">{e(s["name"])}</a></h3>'
         f'<p class="show-meta">{span(s)} · {e(s["city"])}{(" · " + e(s["venue"])) if s.get("venue") else ""}</p>'
