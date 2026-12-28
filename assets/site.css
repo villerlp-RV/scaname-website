@@ -75,21 +75,10 @@ p { margin: 0; }
 /* Both store badges at the same height, side by side when they fit. */
 .appstore-badge, .play-badge { display: inline-block; vertical-align: middle; margin: 4px 6px; }
 .appstore-badge img, .play-badge img { height: 44px; width: auto; display: block; }
-/* iPhone/iPad visitors see only the App Store. Android phones and computers
-   see both stores. */
+/* One store per phone: iPhone/iPad visitors see only the App Store, Android
+   visitors only Google Play. Computers see both. */
 .is-ios .play-badge, .is-ios .play-small, .is-ios .qr-get { display: none !important; }
-/* Room for both badges in the header of an Android phone. */
-@media (max-width: 480px) {
-  .is-android .site-header .wrap { gap: 8px; }
-  .is-android .brand { gap: 8px; }
-  .is-android .brand img { width: 30px; height: 30px; }
-  .is-android .wordmark { font-size: 20px; }
-  .is-android .site-nav { gap: 8px; }
-  .is-android .site-nav a { padding: 8px 0; flex-shrink: 0; }
-  .is-android .site-nav .appstore-small { order: -1; }
-  .is-android .site-nav .appstore-small img, .is-android .site-nav .play-small img { height: 28px; max-width: none; }
-}
-@media (max-width: 350px) { .is-android .wordmark { display: none; } }
+.is-android .appstore-badge, .is-android .appstore-small { display: none !important; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none;
