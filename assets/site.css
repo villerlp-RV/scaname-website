@@ -359,7 +359,8 @@ section.alt { background: var(--paper-2); }
 .try-toast-btn { align-self: flex-start; margin-top: 8px; background: var(--rust); color: #fff; font-weight: 600; font-size: 14px; padding: 7px 16px; border-radius: 999px; text-decoration: none; }
 .try-toast-btn:hover { filter: brightness(1.1); }
 .try-toast-close { background: none; border: 0; color: var(--ink-soft); font-size: 22px; line-height: 1; padding: 0 4px; cursor: pointer; }
-.get-bar:not([hidden]) ~ .try-toast { bottom: 92px; }
+/* One at a time: the Android bar first. */
+.get-bar:not([hidden]) ~ .try-toast { display: none; }
 @media (max-width: 600px) { .try-toast { left: 16px; right: 16px; bottom: 16px; width: auto; } }
 @keyframes try-toast-in { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { .try-toast { animation: none; } }
