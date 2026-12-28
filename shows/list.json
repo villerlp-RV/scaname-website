@@ -1,0 +1,240 @@
+{
+ "checked": "2026-12-15",
+ "fields": {
+  "tech": "Tech & media",
+  "retail": "Retail & consumer",
+  "build": "Construction & trades",
+  "health": "Healthcare",
+  "auto": "Auto & trucks",
+  "food": "Food & agriculture",
+  "realestate": "Real estate",
+  "music": "Music & education"
+ },
+ "shows": [
+  {
+   "slug": "ces-2027",
+   "name": "CES 2027",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "city": "Las Vegas, NV",
+   "field": "tech"
+  },
+  {
+   "slug": "nrf-2027",
+   "name": "NRF 2027: Retail's Big Show",
+   "start": "2027-01-10",
+   "end": "2027-01-12",
+   "city": "New York, NY",
+   "field": "retail"
+  },
+  {
+   "slug": "world-of-concrete-2027",
+   "name": "World of Concrete 2027",
+   "start": "2027-01-19",
+   "end": "2027-01-21",
+   "city": "Las Vegas, NV",
+   "field": "build"
+  },
+  {
+   "slug": "ahr-expo-2027",
+   "name": "AHR Expo 2027",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "city": "Chicago, IL",
+   "field": "build"
+  },
+  {
+   "slug": "inman-connect-ny-2027",
+   "name": "Inman Connect New York 2027",
+   "start": "2027-01-25",
+   "end": "2027-01-28",
+   "city": "New York, NY",
+   "field": "realestate"
+  },
+  {
+   "slug": "ippe-2027",
+   "name": "IPPE 2027",
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "city": "Atlanta, GA",
+   "field": "food"
+  },
+  {
+   "slug": "fetc-2027",
+   "name": "FETC 2027",
+   "start": "2027-01-26",
+   "end": "2027-01-29",
+   "city": "Orlando, FL",
+   "field": "music"
+  },
+  {
+   "slug": "namm-2027",
+   "name": "The 2027 NAMM Show",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "city": "Anaheim, CA",
+   "field": "music"
+  },
+  {
+   "slug": "ibs-2027",
+   "name": "International Builders' Show (IBS) 2027",
+   "start": "2027-02-02",
+   "end": "2027-02-04",
+   "city": "Las Vegas, NV",
+   "field": "build"
+  },
+  {
+   "slug": "world-ag-expo-2027",
+   "name": "World Ag Expo 2027",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "city": "Tulare, CA",
+   "field": "food"
+  },
+  {
+   "slug": "nada-2027",
+   "name": "NADA Show 2027",
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "city": "Orlando, FL",
+   "field": "auto"
+  },
+  {
+   "slug": "toy-fair-2027",
+   "name": "Toy Fair New York 2027",
+   "start": "2027-02-20",
+   "end": "2027-02-23",
+   "city": "New York, NY",
+   "field": "retail"
+  },
+  {
+   "slug": "commodity-classic-2027",
+   "name": "Commodity Classic 2027",
+   "start": "2027-03-02",
+   "end": "2027-03-05",
+   "city": "New Orleans, LA",
+   "field": "food"
+  },
+  {
+   "slug": "aaos-2027",
+   "name": "AAOS 2027 Annual Meeting",
+   "start": "2027-03-03",
+   "end": "2027-03-06",
+   "city": "Las Vegas, NV",
+   "field": "health"
+  },
+  {
+   "slug": "expo-west-2027",
+   "name": "Natural Products Expo West 2027",
+   "start": "2027-03-03",
+   "end": "2027-03-05",
+   "city": "Anaheim, CA",
+   "field": "food"
+  },
+  {
+   "slug": "hse-2027",
+   "name": "Hardlines Supplier Event (formerly the National Hardware Show)",
+   "event": "Hardlines Supplier Event",
+   "start": "2027-03-09",
+   "end": "2027-03-10",
+   "city": "Las Vegas, NV",
+   "field": "retail"
+  },
+  {
+   "slug": "work-truck-week-2027",
+   "name": "Work Truck Week 2027",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "city": "Indianapolis, IN",
+   "field": "auto"
+  },
+  {
+   "slug": "mats-2027",
+   "name": "Mid-America Trucking Show 2027",
+   "start": "2027-03-18",
+   "end": "2027-03-20",
+   "city": "Louisville, KY",
+   "field": "auto"
+  },
+  {
+   "slug": "aad-2027",
+   "name": "AAD 2027 Annual Meeting",
+   "start": "2027-03-19",
+   "end": "2027-03-23",
+   "city": "San Francisco, CA",
+   "field": "health"
+  },
+  {
+   "slug": "nab-2027",
+   "name": "NAB Show 2027",
+   "start": "2027-04-04",
+   "end": "2027-04-07",
+   "city": "Las Vegas, NV",
+   "field": "tech"
+  },
+  {
+   "slug": "himss-2027",
+   "name": "HIMSS27 Global Health Conference & Exhibition",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "city": "Chicago, IL",
+   "field": "health"
+  },
+  {
+   "slug": "acc-2027",
+   "name": "ACC.27 Annual Scientific Session",
+   "start": "2027-04-10",
+   "end": "2027-04-12",
+   "city": "Houston, TX",
+   "field": "health"
+  },
+  {
+   "slug": "nar-legislative-2027",
+   "name": "REALTORS® Legislative Meetings",
+   "start": "2027-05-22",
+   "end": "2027-05-27",
+   "city": "Washington, DC",
+   "field": "realestate"
+  },
+  {
+   "slug": "nra-show-2027",
+   "name": "National Restaurant Association Show 2027",
+   "start": "2027-05-22",
+   "end": "2027-05-25",
+   "city": "Chicago, IL",
+   "field": "food"
+  },
+  {
+   "slug": "asco-2027",
+   "name": "2027 ASCO Annual Meeting",
+   "start": "2027-06-04",
+   "end": "2027-06-08",
+   "city": "Chicago, IL",
+   "field": "health"
+  },
+  {
+   "slug": "apartmentalize-2027",
+   "name": "Apartmentalize 2027",
+   "start": "2027-06-15",
+   "end": "2027-06-17",
+   "city": "Denver, CO",
+   "field": "realestate"
+  },
+  {
+   "slug": "istelive-2027",
+   "name": "ISTELive 27",
+   "start": "2027-06-27",
+   "end": "2027-06-30",
+   "city": "Boston, MA",
+   "field": "music"
+  },
+  {
+   "slug": "nar-nxt-2027",
+   "name": "NAR NXT 2027",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "city": "San Diego, CA",
+   "field": "realestate"
+  }
+ ]
+}

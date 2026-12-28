@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scaname//Trade shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:istelive-2027-2027-06-27@scaname.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270701
+SUMMARY:ISTELive 27
+LOCATION:Boston\, MA\, Menino Convention & Exhibition Center
+URL:https://conference.iste.org/
+DESCRIPTION:Official site: https://conference.iste.org/ . Dates from the of
+ ficial site as of 2026-12-15\; check before you travel. Scan every card an
+ d badge with Scaname: https://scaname.com/?utm_source=calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
