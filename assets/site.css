@@ -287,7 +287,8 @@ section.alt { background: var(--paper-2); }
 .join-row button { font: inherit; font-weight: 700; font-size: 16px; padding: 13px 20px; border-radius: 12px; border: 0; background: var(--rust); color: #fff8ee; cursor: pointer; white-space: nowrap; }
 .join-row button:disabled { opacity: .6; cursor: default; }
 .join-consent { display: flex; gap: 8px; justify-content: center; align-items: flex-start; margin-top: 12px; font-size: 14px; color: var(--ink-soft); text-align: left; }
-.join-consent input { margin-top: 3px; }
+.join-consent { padding: 10px 0; }
+.join-consent input { margin: 0; width: 22px; height: 22px; flex: none; accent-color: var(--rust); }
 .join-msg { margin-top: 12px; font-size: 15px; font-weight: 600; min-height: 1.4em; }
 .join-msg.ok { color: #1f7a4a; }
 .join-msg.err { color: #b3261e; }
@@ -366,7 +367,7 @@ section.alt { background: var(--paper-2); }
 @media (prefers-reduced-motion: reduce) { .try-toast { animation: none; } }
 
 /* Email list at the top of the home page */
-section.join-top { padding: 28px 0 8px; }
+section.join-top { padding: 8px 0 72px; }
 .join-top .join-card { position: relative; max-width: 760px; padding: 34px 28px 26px; border: 2px solid var(--rust); background: linear-gradient(180deg, var(--rust-soft), transparent 70%), var(--card); }
 .join-badge { width: 78px; height: 78px; margin: -6px auto 10px; border-radius: 50%; background: var(--rust); color: #fff8ee; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; box-shadow: 0 10px 24px -10px rgba(139,69,19,.6); transform: rotate(-8deg); }
 .join-badge b { font-size: 28px; font-weight: 800; }
@@ -399,7 +400,7 @@ section.join-top { padding: 28px 0 8px; }
 .show-tag { padding: 3px 10px; border-radius: 999px; background: var(--paper-2); color: var(--ink-soft); font-weight: 600; }
 .show-cal { font-weight: 700; }
 .shows-note { margin-top: 28px; font-size: 14px; color: var(--muted); }
-.shows-join { padding-top: 48px; }
+section.shows-join { padding: 48px 0 8px; }
 .shows-cta { text-align: center; max-width: 680px; padding: 48px 0 72px; }
 .shows-cta h2 { font-size: clamp(26px, 3.6vw, 36px); }
 .shows-cta p { margin: 12px 0 20px; color: var(--ink-soft); }
@@ -451,13 +452,7 @@ section.join-top { padding: 28px 0 8px; }
 .share-block h3 { font-size: 24px; }
 .share-block p { color: var(--ink-soft); margin-top: 6px; }
 @media (max-width: 560px) {
-  .join-top .join-badge, .join-top .join-perks, .join-top .join-more, .join-top .eyebrow { display: none; }
-  section.join-top { padding: 14px 0 0; }
   .hero { padding-top: 24px; }
-  .join-top .join-card { padding: 18px 16px 12px; }
-  .join-top .join-card h2 { font-size: 25px; margin-top: 0; }
-  .join-top .join-lede { font-size: 15px; line-height: 1.45; margin-top: 6px; }
-  .join-top .join-form { margin-top: 12px; }
   .compare tr > :first-child { width: 132px; }
   .site-footer nav a { padding: 10px 0; }
 }
@@ -469,3 +464,6 @@ section.join-top { padding: 28px 0 8px; }
 .help-pic { margin: 32px 0; }
 .help-pic .phone { margin: 0 auto; }
 .help-pic figcaption { text-align: center; color: var(--ink-soft); font-size: 15px; margin-top: 14px; }
+.maker a { display: inline-block; padding: 12px 6px; }
+/* Phones: a full-size tap area around the header's store badge. */
+@media (max-width: 720px) { .site-nav .play-small, .site-nav .appstore-small { padding: 7px 0; margin: -7px 0; } }

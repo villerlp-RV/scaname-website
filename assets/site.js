@@ -2,14 +2,20 @@
 // - iPhone/iPad: only the App Store badge; Android: only Google Play (site.css).
 // - Android phones: a "Get Scaname" bar once the top badge scrolls away,
 //   hidden again at the closing call to action; it can be closed.
-//   Neither it nor the "Try before you buy" note shows above the hero, where
-//   the email form is.
+//   Neither it nor the "Try before you buy" note shows over the hero or the
+//   email form.
 // - Reduced motion: the demo video doesn't autoplay.
 
 // Calls back with whether the visitor has scrolled past el. The root reaches
 // far below the screen, so an element still further down counts as not passed.
 function watchPast(el, cb) {
   new IntersectionObserver(function (e) { cb(!e[e.length - 1].isIntersecting); }, { rootMargin: "0px 0px 100000px 0px" }).observe(el);
+}
+
+// Calls back when the email form (#bonus) comes on or goes off the screen.
+function watchForm(cb) {
+  var form = document.getElementById("bonus");
+  if (form) new IntersectionObserver(function (e) { cb(e[e.length - 1].isIntersecting); }).observe(form);
 }
 
 (function () {
@@ -33,8 +39,9 @@ function watchPast(el, cb) {
   if (closed) return;
   var heroCta = document.querySelector(".hero .cta");
   var endCta = document.querySelector(".cta-band");
-  var pastHero = false, endVisible = false;
-  var update = function () { bar.hidden = closed || !pastHero || endVisible; };
+  var pastHero = false, endVisible = false, formVisible = false;
+  var update = function () { bar.hidden = closed || !pastHero || endVisible || formVisible; };
+  watchForm(function (v) { formVisible = v; update(); });
   watchPast(heroCta, function (past) { pastHero = past; update(); });
   if (endCta) new IntersectionObserver(function (e) { endVisible = e[0].isIntersecting; update(); }).observe(endCta);
   bar.querySelector(".get-bar-close").addEventListener("click", function () {
@@ -132,7 +139,7 @@ function watchPast(el, cb) {
   var done = false;
   try { done = sessionStorage.getItem(KEY) === "1"; } catch (e) {}
   if (done) return;
-  var pastHero = false, tryVisible = false;
+  var pastHero = false, tryVisible = false, formVisible = false;
   var finish = function () {
     done = true;
     try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
@@ -141,8 +148,9 @@ function watchPast(el, cb) {
   var update = function () {
     if (done) return;
     if (tryVisible) return finish(); // they found it
-    toast.hidden = !pastHero;
+    toast.hidden = !pastHero || formVisible;
   };
+  watchForm(function (v) { formVisible = v; update(); });
   watchPast(hero, function (past) { pastHero = past; update(); });
   new IntersectionObserver(function (e) { tryVisible = e[0].isIntersecting; update(); }, { threshold: 0.25 }).observe(tryEl);
   toast.querySelector(".try-toast-close").addEventListener("click", finish);
