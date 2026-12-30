@@ -116,14 +116,36 @@ function watchForm(cb) {
   });
 })();
 
-// Try it: size the card playground's iframe to its content.
+// Try it: size the card playground's iframe to its content. It loads as the
+// page scrolls to it, so a jump to something further down (Pricing) would
+// stop short when it grows: go there again, unless the visitor has scrolled.
 (function () {
   var f = document.getElementById("try-card");
   if (!f) return;
+  var target = null, timer;
+  var forget = function () { target = null; };
+  var remember = function () {
+    var el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    target = el && (f.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) ? el : null;
+    clearTimeout(timer);
+    timer = setTimeout(forget, 6000);
+  };
+  var goBack = function () {
+    if (target && Math.abs(target.getBoundingClientRect().top) > 2) target.scrollIntoView({ behavior: "instant" });
+  };
+  remember();
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest('a[href*="#"]')) setTimeout(remember, 0);
+  });
+  ["wheel", "touchmove", "keydown"].forEach(function (n) { window.addEventListener(n, forget, { passive: true }); });
   window.addEventListener("message", function (e) {
     if (e.source !== f.contentWindow || !e.data || e.data.type !== "scaname-try-height") return;
     var h = Math.max(400, Math.min(4000, Number(e.data.height) || 0));
+    if (f.offsetHeight === h) return;
     f.style.height = h + "px";
+    // After the browser's own adjustment, so the two don't add up.
+    setTimeout(goBack, 80);
+    setTimeout(goBack, 400);
   });
 })();
 
