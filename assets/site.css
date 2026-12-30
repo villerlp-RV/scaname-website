@@ -433,3 +433,39 @@ section.join-top { padding: 28px 0 8px; }
 .guide-list p { color: var(--ink-soft); margin-top: 8px; max-width: 62ch; }
 @media (max-width: 680px) { .guides-top { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 920px) { .site-nav a[href="/#features"] { display: none; } }
+
+/* Home page: audience line, story, plan comparison, gifts and referrals */
+.hero-who { letter-spacing: .04em; text-transform: none; font-size: 16px; line-height: 1.45; max-width: 36ch; }
+.phones-note { margin-top: 18px; text-align: center; color: var(--ink-soft); font-size: 15px; }
+.why h2 { font-size: clamp(32px, 4.4vw, 48px); margin: 10px 0 18px; }
+.why .wrap > p:not(.eyebrow) { color: var(--ink-soft); font-size: 18px; margin-top: 14px; }
+.plan .anchor { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+.compare { margin-top: 28px; overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.compare table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
+.compare th, .compare td { padding: 12px 14px; border-top: 1px solid var(--line); text-align: center; }
+.compare thead tr > th { font-weight: 700; border-top: 0; font-size: 16px; }
+.compare tr > :first-child { text-align: left; font-weight: 600; position: sticky; left: 0; background: var(--card); width: 30%; }
+.compare tr > :last-child { background: var(--rust-soft); font-weight: 600; }
+.compare-note { text-align: center; margin: 12px auto 0; color: var(--ink-soft); font-size: 15px; max-width: 62ch; }
+.share-block { max-width: 680px; margin: 28px auto 0; text-align: center; }
+.share-block h3 { font-size: 24px; }
+.share-block p { color: var(--ink-soft); margin-top: 6px; }
+@media (max-width: 560px) {
+  .join-top .join-badge, .join-top .join-perks, .join-top .join-more, .join-top .eyebrow { display: none; }
+  section.join-top { padding: 14px 0 0; }
+  .hero { padding-top: 24px; }
+  .join-top .join-card { padding: 18px 16px 12px; }
+  .join-top .join-card h2 { font-size: 25px; margin-top: 0; }
+  .join-top .join-lede { font-size: 15px; line-height: 1.45; margin-top: 6px; }
+  .join-top .join-form { margin-top: 12px; }
+  .compare tr > :first-child { width: 132px; }
+  .site-footer nav a { padding: 10px 0; }
+}
+.related { margin: 32px 0 8px; }
+.related h2 { font-size: 24px; }
+.related ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.related li { border-top: 1px solid var(--line); }
+.related a { display: block; padding: 11px 0; }
+.help-pic { margin: 32px 0; }
+.help-pic .phone { margin: 0 auto; }
+.help-pic figcaption { text-align: center; color: var(--ink-soft); font-size: 15px; margin-top: 14px; }

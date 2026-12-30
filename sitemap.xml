@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://scaname.com/</loc></url>
-  <url><loc>https://scaname.com/shows</loc></url>
-  <url><loc>https://scaname.com/guides</loc></url>
-  <url><loc>https://scaname.com/guides/merge-duplicate-contacts-iphone</loc></url>
-  <url><loc>https://scaname.com/guides/keep-track-of-networking-contacts</loc></url>
-  <url><loc>https://scaname.com/support</loc></url>
-  <url><loc>https://scaname.com/privacy</loc></url>
-  <url><loc>https://scaname.com/terms</loc></url>
-  <url><loc>https://scaname.com/delete-account</loc></url>
+  <url><loc>https://scaname.com/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/shows</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/business-card-scanner-no-subscription</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/scan-event-badges</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/guides</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/guides/merge-duplicate-contacts-iphone</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/guides/keep-track-of-networking-contacts</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/support</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/privacy</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/terms</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://scaname.com/delete-account</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
