@@ -413,3 +413,23 @@ section.join-top { padding: 28px 0 8px; }
 .site-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
 .site-nav a { white-space: nowrap; }
 @media (max-width: 1040px) { .site-nav { gap: 16px; } .site-nav a[href="/#try"], .site-nav a[href="/#holiday"] { display: none; } }
+
+/* Guides (/guides): two matching contact cards becoming one. */
+.guides-top { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.guides-top > * { min-width: 0; }
+.guides-top h1 { text-wrap: balance; }
+.guides-top .updated { margin-bottom: 0; font-size: 17px; }
+.guide-pic { position: relative; height: 330px; }
+.guide-card { position: absolute; width: min(250px, 72%); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; box-shadow: var(--shadow); }
+.guide-card b { display: block; font: 500 23px/1.2 var(--display); }
+.guide-card span { color: var(--ink-soft); font-size: 15px; }
+.guide-card.a { left: 0; top: 6px; transform: rotate(-5deg); }
+.guide-card.b { right: 0; top: 98px; transform: rotate(5deg); }
+.guide-card.one { left: 50%; bottom: 0; transform: translateX(-50%); width: min(290px, 84%); background: #8b4513; border-color: #8b4513; }
+.guide-card.one b, .guide-card.one span { color: #fff; }
+.guide-list { margin-top: 44px; }
+.guide-list h2 { font-size: 26px; }
+.guide-list > div { border-top: 1px solid var(--line); padding: 22px 0; }
+.guide-list p { color: var(--ink-soft); margin-top: 8px; max-width: 62ch; }
+@media (max-width: 680px) { .guides-top { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 920px) { .site-nav a[href="/#features"] { display: none; } }
