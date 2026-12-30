@@ -413,3 +413,59 @@ section.join-top { padding: 28px 0 8px; }
 .site-nav a[aria-current="page"] { color: var(--ink); font-weight: 600; }
 .site-nav a { white-space: nowrap; }
 @media (max-width: 1040px) { .site-nav { gap: 16px; } .site-nav a[href="/#try"], .site-nav a[href="/#holiday"] { display: none; } }
+
+/* Guides (/guides): two matching contact cards becoming one. */
+.guides-top { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.guides-top > * { min-width: 0; }
+.guides-top h1 { text-wrap: balance; }
+.guides-top .updated { margin-bottom: 0; font-size: 17px; }
+.guide-pic { position: relative; height: 330px; }
+.guide-card { position: absolute; width: min(250px, 72%); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; box-shadow: var(--shadow); }
+.guide-card b { display: block; font: 500 23px/1.2 var(--display); }
+.guide-card span { color: var(--ink-soft); font-size: 15px; }
+.guide-card.a { left: 0; top: 6px; transform: rotate(-5deg); }
+.guide-card.b { right: 0; top: 98px; transform: rotate(5deg); }
+.guide-card.one { left: 50%; bottom: 0; transform: translateX(-50%); width: min(290px, 84%); background: #8b4513; border-color: #8b4513; }
+.guide-card.one b, .guide-card.one span { color: #fff; }
+.guide-list { margin-top: 44px; }
+.guide-list h2 { font-size: 26px; }
+.guide-list > div { border-top: 1px solid var(--line); padding: 22px 0; }
+.guide-list p { color: var(--ink-soft); margin-top: 8px; max-width: 62ch; }
+@media (max-width: 680px) { .guides-top { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 920px) { .site-nav a[href="/#features"] { display: none; } }
+
+/* Home page: audience line, story, plan comparison, gifts and referrals */
+.hero-who { letter-spacing: .04em; text-transform: none; font-size: 16px; line-height: 1.45; max-width: 36ch; }
+.phones-note { margin-top: 18px; text-align: center; color: var(--ink-soft); font-size: 15px; }
+.why h2 { font-size: clamp(32px, 4.4vw, 48px); margin: 10px 0 18px; }
+.why .wrap > p:not(.eyebrow) { color: var(--ink-soft); font-size: 18px; margin-top: 14px; }
+.plan .anchor { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+.compare { margin-top: 28px; overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.compare table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; }
+.compare th, .compare td { padding: 12px 14px; border-top: 1px solid var(--line); text-align: center; }
+.compare thead tr > th { font-weight: 700; border-top: 0; font-size: 16px; }
+.compare tr > :first-child { text-align: left; font-weight: 600; position: sticky; left: 0; background: var(--card); width: 30%; }
+.compare tr > :last-child { background: var(--rust-soft); font-weight: 600; }
+.compare-note { text-align: center; margin: 12px auto 0; color: var(--ink-soft); font-size: 15px; max-width: 62ch; }
+.share-block { max-width: 680px; margin: 28px auto 0; text-align: center; }
+.share-block h3 { font-size: 24px; }
+.share-block p { color: var(--ink-soft); margin-top: 6px; }
+@media (max-width: 560px) {
+  .join-top .join-badge, .join-top .join-perks, .join-top .join-more, .join-top .eyebrow { display: none; }
+  section.join-top { padding: 14px 0 0; }
+  .hero { padding-top: 24px; }
+  .join-top .join-card { padding: 18px 16px 12px; }
+  .join-top .join-card h2 { font-size: 25px; margin-top: 0; }
+  .join-top .join-lede { font-size: 15px; line-height: 1.45; margin-top: 6px; }
+  .join-top .join-form { margin-top: 12px; }
+  .compare tr > :first-child { width: 132px; }
+  .site-footer nav a { padding: 10px 0; }
+}
+.related { margin: 32px 0 8px; }
+.related h2 { font-size: 24px; }
+.related ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.related li { border-top: 1px solid var(--line); }
+.related a { display: block; padding: 11px 0; }
+.help-pic { margin: 32px 0; }
+.help-pic .phone { margin: 0 auto; }
+.help-pic figcaption { text-align: center; color: var(--ink-soft); font-size: 15px; margin-top: 14px; }

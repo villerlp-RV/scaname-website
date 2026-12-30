@@ -34,3 +34,11 @@ ended are hidden on the page right away and drop out of the files on the next bu
 The build also writes `shows/list.json`, which the app reads for Event mode: add
 keys if needed, but don't rename or remove any. Give a show a short `"event"`
 name if its name is over 60 characters. No show logos; names and links only.
+
+## Search details
+- `sitemap.xml`: set a page's `<lastmod>` to the day its content really changed.
+- Every page has JSON-LD in its `<head>`. The home and support pages repeat their FAQ there, so change
+  both when a question, answer or price changes. Prices are also in `llms.txt`,
+  `business-card-scanner-no-subscription.html` and the home comparison table.
+- Titles: 30 to 60 characters. Descriptions: 110 to 160.
+- No tracking code, and no customer quotes or numbers unless they're real and used with permission.

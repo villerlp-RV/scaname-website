@@ -1,0 +1,16 @@
+# Scaname
+
+> Scan business cards and event badges into contacts. Auto-capture, AI that reads every line, follow-ups, a QR business card, and no subscription.
+
+Scaname is a business card and event badge scanner for iPhone and Android, made for one person rather than teams. It captures the card by itself, reads 10 languages, and marks fields it isn't sure about.
+
+Prices (US dollars, all one-time, no subscription): 5 free scans; 25 scans $2.99; 75 scans $6.99; Lifetime unlimited scans $39.99; Pro $9.99 (12 premium card designs, up to 50 cards, one-tap event exports); Lifetime + Pro $44.99; Holiday Greetings $4.99. CSV export of all contacts is free. There is no automatic CRM sync.
+
+## Pages
+- [Home](https://scaname.com/): features, prices and common questions
+- [Card scanner without a subscription](https://scaname.com/business-card-scanner-no-subscription)
+- [Scan event badges](https://scaname.com/scan-event-badges)
+- [Trade show calendar](https://scaname.com/shows)
+- [Guides](https://scaname.com/guides)
+- [Support](https://scaname.com/support)
+- [Privacy policy](https://scaname.com/privacy)
