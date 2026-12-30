@@ -13,5 +13,6 @@ Prices (US dollars, all one-time, no subscription): 5 free scans; 25 scans $2.99
 - [Trade show calendar](https://scaname.com/shows)
 - [Guides](https://scaname.com/guides)
 - [About](https://scaname.com/about): who makes Scaname, and why you pay once
+- [What's new](https://scaname.com/changelog): dated app updates
 - [Support](https://scaname.com/support)
 - [Privacy policy](https://scaname.com/privacy)
