@@ -19,6 +19,11 @@ fetch the new file as soon as it changes (GitHub Pages lets browsers cache
 files for 10 minutes). After editing either one, update the version in every
 `.html` file, e.g. with the first 8 characters of `sha1sum assets/site.css`.
 
+## Guides (`/guides`)
+`guides.html` lists the articles in `guides/`. To add one, copy an existing article,
+then add it to `guides.html` and `sitemap.xml`. Check every how-to step against the
+maker's own help page, describe only what the app really does, and don't name competitors.
+
 ## Trade show calendar (`/shows`)
 `shows.html` and the calendar files in `shows/` are built from
 `tools/shows.json` by `tools/build_shows.py` (page layout:
