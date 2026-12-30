@@ -69,6 +69,8 @@ p { margin: 0; }
 .site-nav .appstore-small img { height: 30px; width: auto; display: block; }
 @media (max-width: 720px) {
   .site-nav a:not(.play-small):not(.appstore-small) { display: none; }
+  /* The price is the one link phones get: it's a long scroll away. */
+  .site-nav a[href="/#pricing"]:not(.play-small):not(.appstore-small) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; font-weight: 600; color: var(--ink); }
 }
 
 /* Buttons and badges */
@@ -342,6 +344,8 @@ section.alt { background: var(--paper-2); }
 .try-head p:last-child { color: var(--ink-soft); }
 .try-frame { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #f3ece1; }
 .try-frame iframe { display: block; width: 100%; border: 0; }
+/* About its real height on phones, so the page moves less as it loads. */
+@media (max-width: 767px) { .try-frame iframe { height: 1980px; } }
 .try-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; margin-top: 26px; text-align: center; }
 .try-foot p { color: var(--ink-soft); max-width: 52ch; margin: 0; font-size: 15px; }
 
@@ -467,3 +471,4 @@ section.shows-join { padding: 48px 0 8px; }
 .maker a { display: inline-block; padding: 12px 6px; }
 /* Phones: a full-size tap area around the header's store badge. */
 @media (max-width: 720px) { .site-nav .play-small, .site-nav .appstore-small { padding: 7px 0; margin: -7px 0; } }
+@media (max-width: 360px) { .site-header .wordmark { font-size: 22px; } }
